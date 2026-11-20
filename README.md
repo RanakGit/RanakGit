@@ -106,15 +106,27 @@ A cheminformatics workflow for exploring QSAR modeling in KNIME.
 </td>
 <td width="50%" valign="top">
 
-### More on GitHub
+### 🧬 EGFR T790M Structure Comparison
 
-Browse all repositories, experiments, and project updates.
+An in-silico comparison of AlphaFold Server models for the wild-type and
+T790M-mutant EGFR kinase domain with ATP and Mg2+. Includes five-model
+confidence summaries and the model-0 residue-79-to-ATP distance.
 
-[![Repositories](https://img.shields.io/badge/Browse_all_repositories-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RanakGit?tab=repositories)
+**Python · Biopython · AlphaFold Server · mmCIF**
+
+[Explore the repository](https://github.com/RanakGit/AlphaFold-Project-1)
+
+> AlphaFold Server outputs are for non-commercial, theoretical modeling only;
+> they are not clinical or binding-affinity evidence. [Output terms](https://alphafoldserver.com/output-terms).
 
 </td>
 </tr>
 </table>
+
+<p align="center">
+Browse all repositories, experiments, and project updates:
+<a href="https://github.com/RanakGit?tab=repositories">More on GitHub</a>
+</p>
 
 ## Toolbox
 
